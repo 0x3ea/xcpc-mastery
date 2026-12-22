@@ -1,0 +1,6 @@
+# Build artifacts
+*.out
+*.o
+*.obj
+*.exe
+*.dSYM/
